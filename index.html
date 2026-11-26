@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Створення акаунта</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <main class="page">
+        <section class="card">
+
+            <header>
+                <div class="logo">A</div>
+                <div>
+                    <h1>Створення акаунта</h1>
+                    <p>Заповніть дані для автентифікації</p>
+                </div>
+            </header>
+
+            <form id="registrationForm" novalidate>
+
+                <div class="field">
+                    <label for="firstName">Ім’я</label>
+                    <input
+                        id="firstName"
+                        type="text"
+                        placeholder="Наприклад, Ярослав"
+                    >
+                    <small id="firstNameMessage"></small>
+                </div>
+
+                <div class="field">
+                    <label for="surname">Прізвище</label>
+                    <input
+                        id="surname"
+                        type="text"
+                        placeholder="Наприклад, Шевченко"
+                    >
+                    <small id="surnameMessage"></small>
+                </div>
+
+                <div class="field">
+                    <label for="email">Електронна пошта</label>
+                    <input
+                        id="email"
+                        type="email"
+                        placeholder="name@example.com"
+                    >
+                    <small id="emailMessage"></small>
+                </div>
+
+                <div class="field">
+                    <label for="password">Пароль</label>
+
+                    <div class="password">
+                        <input
+                            id="password"
+                            type="password"
+                            placeholder="Створіть надійний пароль"
+                        >
+
+                        <button type="button" id="togglePassword">
+                            Показати
+                        </button>
+                    </div>
+
+                    <small id="passwordMessage"></small>
+
+                    <p class="hint">
+                        Мінімум 8 символів, велика й мала літера,
+                        цифра та спеціальний символ.
+                    </p>
+                </div>
+
+                <button id="submitButton" type="submit" disabled>
+                    НАДІСЛАТИ
+                </button>
+
+                <p class="note" id="formNote">
+                    Заповніть усі поля, щоб активувати кнопку.
+                </p>
+
+            </form>
+        </section>
+
+        <footer>
+            Безпека облікового запису починається з надійного пароля.
+        </footer>
+    </main>
+
+</body>
+</html>
